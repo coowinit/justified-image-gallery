@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000">
+  <rect width="1400" height="1000" fill="#D9D1E8"/>
+  <circle cx="1064.0" cy="280.0" r="110.0" fill="#9888B2" opacity="0.72"/>
+  <path d="M0 780.0 L392.0 480.0 L658.0 660.0 L924.0 400.0 L1400 730.0 V1000 H0 Z" fill="#9888B2" opacity="0.62"/>
+  <path d="M0 880.0 L308.0 700.0 L532.0 820.0 L812.0 620.0 L1400 900.0 V1000 H0 Z" fill="#9888B2" opacity="0.34"/>
+</svg>
